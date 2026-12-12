@@ -1,17 +1,20 @@
 import requests
 import json
+from datetime import date
+
 
 import os
 from dotenv import load_dotenv
 
 load_dotenv(dotenv_path='./.env')  # Load environment variables from .env file
 API_KEY = os.getenv('API_KEY')
-
+CHANNEL_HANDLE = "MrBeast"
+maxResult = 50
 
 def get_playlist_id():
     try:
         
-        url = f'https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&forHandle=MrBeast&key={API_KEY}'
+        url = f'https://youtube.googleapis.com/youtube/v3/channels?part=contentDetails&forHandle={CHANNEL_HANDLE}&key={API_KEY}'
 
         response = requests.get(url)
         response.raise_for_status()  # Raise an exception for HTTP errors
@@ -22,15 +25,101 @@ def get_playlist_id():
 
         #data=response.json()
         #print(channel_playlistId)
+        #Seeing Json:
         # print(json.dumps(data, indent=4))
         return channel_playlistId
     except requests.exceptions.RequestException as e:
         raise e
     
+def get_video_ids(playlistId):
+    video_ids = []
+    pageToken = None
+   
+    base_url = f'https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults={maxResult}&playlistId={playlistId}&key={API_KEY}'
+    playlistId = get_playlist_id()
+    try:
+        while True:
+            url = base_url
+            if pageToken:
+                url += f'&pageToken={pageToken}'
+            response = requests.get(url)
+            response.raise_for_status()  # Raise an exception for HTTP errors
+            data = response.json()
+            items = data.get('items', [])
+            for item in items:
+                video_id = item['contentDetails']['videoId']
+                video_ids.append(video_id)
+            pageToken = data.get('nextPageToken')
+            if not pageToken:
+                break
+            
+        return video_ids
+            
+        
+    except requests.exceptions.RequestException as e:
+        raise e
+
+
+
+
+def extract_video_data(video_ids):
+    
+    extracted_data = []
+    
+    def batch_list(video_id_lst, batch_size):
+        for i in range(0, len(video_id_lst), batch_size):
+            yield video_id_lst[i:i + batch_size]
+ 
+    try:
+        for batch in batch_list(video_ids, maxResult):
+            video_id_str= ",".join(batch)
+            
+            url = f'https://youtube.googleapis.com/youtube/v3/videos?part=contentDetails&part=snippet&part=statistics&id={video_id_str}&key={API_KEY}'
+            
+            response = requests.get(url)
+            response.raise_for_status()  # Raise an exception for HTTP errors
+            data = response.json()
+            
+            for item in data.get('items', []):
+                video_id = item['id']
+                snippet = item['snippet']
+                content_details = item['contentDetails']
+                statistics = item.get('statistics', {})
+                
+                
+                video_data = {
+                            'video_id': video_id,
+                            'title': snippet['title'],
+                            'published_at': snippet['publishedAt'],
+                            'duration': content_details['duration'],
+                            'view_count': statistics.get('viewCount', None),
+                            'like_count': statistics.get('likeCount', None),
+                            'comment_count': statistics.get('commentCount', None),
+                        
+                    }
+                extracted_data.append(video_data)
+                
+        return extracted_data
+        
+    except requests.exceptions.RequestException as e:
+        raise e
+ 
+ 
+def save_to_json(extracted_data):
+    file_path= f"./data/YT_data_{date.today()}.json"
+     
+    #Contex manager:
+    with open(file_path, 'w', encoding='utf-8') as json_outfile:
+        json.dump(extracted_data, json_outfile, indent=4, ensure_ascii=False)
+ 
+ 
+            
 # To execute this function:
 if __name__ == "__main__":
-    try:
-        playlist_id = get_playlist_id()
-        print(f"Playlist ID: {playlist_id}")
-    except Exception as e:
-        print(f"An error occurred: {e}")
+    playlist_id = get_playlist_id()
+    video_ids = get_video_ids(playlist_id)
+    video_data = extract_video_data(video_ids)
+    save_to_json(video_data)
+   #print(json.dumps(video_data, indent=4))
+   #rint(get_video_ids(playlist_id))
+  
