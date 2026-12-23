@@ -1,2 +1,4 @@
+#Soda connects to your database or data warehouse and executes configurable data quality checks
 soda-core-postgres==3.3.14
+#For functional testing
 pytest==8.3.3
