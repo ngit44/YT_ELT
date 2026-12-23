@@ -1,6 +1,7 @@
 # Contains all ci cd workflows for yt-elt project:
 name: CI-CD Pipeline
 
+# trigger workflow on push to main branch, pull request to main branch, or manual trigger:
 on:
     push:
         branches:
@@ -9,7 +10,7 @@ on:
     pull_request:
         branches:
             - main
-    workflow_dispatch:
+    workflow_dispatch:  #It allows you to manually trigger the workflow from the GitHub Actions tab in your repository.
 
 jobs:
     build-and-push-image:
