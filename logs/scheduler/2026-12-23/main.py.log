@@ -808,3 +808,798 @@
 [2026-12-23T19:22:42.885+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:22:42.885+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
 [2026-12-23T19:22:42.891+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:22:42.891+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
 [2026-12-23T19:22:42.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.600 seconds
+[2026-12-23T19:23:13.224+0000] {processor.py:161} INFO - Started process (PID=200) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:23:13.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:23:13.235+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:13.235+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:23:13.448+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:23:13.482+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:13.482+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:23:13.531+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:13.530+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:23:13.543+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:13.543+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:23:13.551+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:13.549+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:23:13.579+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.362 seconds
+[2026-12-23T19:23:43.861+0000] {processor.py:161} INFO - Started process (PID=207) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:23:43.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:23:43.871+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:43.870+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:23:44.111+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:23:44.142+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:44.141+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:23:44.167+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:44.167+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:23:44.174+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:44.174+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:23:44.178+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:23:44.178+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:23:44.201+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.346 seconds
+[2026-12-23T19:24:14.505+0000] {processor.py:161} INFO - Started process (PID=214) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:24:14.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:24:14.514+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:14.514+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:24:14.746+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:24:14.783+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:14.783+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:24:14.809+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:14.808+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:24:14.816+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:14.816+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:24:14.820+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:14.820+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:24:14.847+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.350 seconds
+[2026-12-23T19:24:45.127+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:24:45.131+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:24:45.137+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:45.137+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:24:45.353+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:24:45.399+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:45.399+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:24:45.425+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:45.425+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:24:45.434+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:45.434+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:24:45.438+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:24:45.438+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:24:45.464+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.347 seconds
+[2026-12-23T19:25:15.752+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:25:15.755+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:25:15.762+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:15.762+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:25:15.972+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:25:16.012+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:16.012+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:25:16.034+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:16.034+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:25:16.045+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:16.045+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:25:16.050+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:16.050+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:25:16.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.332 seconds
+[2026-12-23T19:25:46.337+0000] {processor.py:161} INFO - Started process (PID=235) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:25:46.340+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:25:46.348+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:46.347+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:25:46.532+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:25:46.563+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:46.562+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:25:46.582+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:46.582+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:25:46.593+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:46.593+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:25:46.597+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:25:46.597+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:25:46.621+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.290 seconds
+[2026-12-23T19:26:16.908+0000] {processor.py:161} INFO - Started process (PID=242) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:26:16.913+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:26:16.919+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:16.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:26:17.142+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:26:17.183+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:17.182+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:26:17.209+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:17.209+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:26:17.221+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:17.221+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:26:17.230+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:17.229+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:26:17.266+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.365 seconds
+[2026-12-23T19:26:47.567+0000] {processor.py:161} INFO - Started process (PID=249) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:26:47.572+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:26:47.580+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:47.579+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:26:47.859+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:26:47.890+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:47.890+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:26:47.913+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:47.913+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:26:47.924+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:47.924+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:26:47.928+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:26:47.928+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:26:47.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.391 seconds
+[2026-12-23T19:27:18.249+0000] {processor.py:161} INFO - Started process (PID=256) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:27:18.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:27:18.264+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:18.263+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:27:18.497+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:27:18.543+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:18.543+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:27:18.583+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:18.583+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:27:18.594+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:18.594+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:27:18.597+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:18.597+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:27:18.626+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.382 seconds
+[2026-12-23T19:27:48.846+0000] {processor.py:161} INFO - Started process (PID=269) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:27:48.851+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:27:48.862+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:48.861+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:27:49.124+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:27:49.160+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:49.160+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:27:49.181+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:49.181+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:27:49.191+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:49.191+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:27:49.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:27:49.194+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:27:49.537+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.698 seconds
+[2026-12-23T19:28:19.826+0000] {processor.py:161} INFO - Started process (PID=276) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:28:19.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:28:19.835+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:19.834+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:28:19.999+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:28:20.028+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:20.028+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:28:20.060+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:20.059+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:28:20.072+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:20.071+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:28:20.076+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:20.076+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:28:20.107+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.287 seconds
+[2026-12-23T19:28:50.286+0000] {processor.py:161} INFO - Started process (PID=283) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:28:50.291+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:28:50.297+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:50.296+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:28:50.509+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:28:50.546+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:50.546+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:28:50.579+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:50.579+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:28:50.587+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:50.586+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:28:50.594+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:28:50.594+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:28:50.649+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.369 seconds
+[2026-12-23T19:29:20.952+0000] {processor.py:161} INFO - Started process (PID=290) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:29:20.956+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:29:20.962+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:20.962+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:29:21.209+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:29:21.237+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:21.237+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:29:21.258+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:21.258+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:29:21.266+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:21.266+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:29:21.272+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:21.272+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:29:21.294+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.348 seconds
+[2026-12-23T19:29:51.584+0000] {processor.py:161} INFO - Started process (PID=297) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:29:51.589+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:29:51.595+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:51.594+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:29:51.830+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:29:51.863+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:51.863+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:29:51.887+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:51.887+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:29:51.896+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:51.895+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:29:51.901+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:29:51.901+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:29:51.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.348 seconds
+[2026-12-23T19:30:22.189+0000] {processor.py:161} INFO - Started process (PID=304) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:30:22.193+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:30:22.200+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:22.199+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:30:22.409+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:30:22.442+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:22.442+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:30:22.466+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:22.466+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:30:22.475+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:22.474+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:30:22.480+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:22.480+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:30:22.504+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.324 seconds
+[2026-12-23T19:30:52.790+0000] {processor.py:161} INFO - Started process (PID=311) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:30:52.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:30:52.801+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:52.800+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:30:53.001+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:30:53.064+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:53.064+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:30:53.094+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:53.093+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:30:53.103+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:53.102+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:30:53.107+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:30:53.106+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:30:53.131+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.349 seconds
+[2026-12-23T19:31:23.430+0000] {processor.py:161} INFO - Started process (PID=318) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:31:23.436+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:31:23.445+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:23.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:31:23.676+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:31:23.715+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:23.714+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:31:23.738+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:23.738+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:31:23.746+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:23.746+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:31:23.753+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:23.753+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:31:23.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.366 seconds
+[2026-12-23T19:31:54.085+0000] {processor.py:161} INFO - Started process (PID=325) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:31:54.091+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:31:54.100+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:54.100+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:31:54.409+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:31:54.453+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:54.453+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:31:54.484+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:54.484+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:31:54.495+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:54.495+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:31:54.500+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:31:54.500+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:31:54.531+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.456 seconds
+[2026-12-23T19:32:24.809+0000] {processor.py:161} INFO - Started process (PID=332) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:32:24.813+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:32:24.819+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:24.819+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:32:25.058+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:32:25.107+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:25.106+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:32:25.133+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:25.133+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:32:25.144+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:25.144+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:32:25.150+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:25.149+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:32:25.181+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.378 seconds
+[2026-12-23T19:32:55.490+0000] {processor.py:161} INFO - Started process (PID=339) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:32:55.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:32:55.500+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:55.499+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:32:55.685+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:32:55.716+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:55.716+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:32:55.740+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:55.740+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:32:55.747+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:55.747+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:32:55.752+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:32:55.752+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:32:55.779+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.294 seconds
+[2026-12-23T19:33:26.055+0000] {processor.py:161} INFO - Started process (PID=346) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:33:26.059+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:33:26.065+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:26.064+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:33:26.265+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:33:26.297+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:26.297+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:33:26.320+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:26.319+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:33:26.329+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:26.328+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:33:26.333+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:26.333+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:33:26.357+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.312 seconds
+[2026-12-23T19:33:56.640+0000] {processor.py:161} INFO - Started process (PID=353) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:33:56.644+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:33:56.650+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:56.649+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:33:56.904+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:33:56.942+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:56.942+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:33:56.963+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:56.962+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:33:56.974+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:56.973+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:33:56.979+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:33:56.979+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:33:57.006+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.373 seconds
+[2026-12-23T19:34:27.289+0000] {processor.py:161} INFO - Started process (PID=360) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:34:27.293+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:34:27.299+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:27.298+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:34:27.527+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:34:27.563+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:27.563+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:34:27.586+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:27.585+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:34:27.593+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:27.593+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:34:27.599+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:27.599+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:34:27.623+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.340 seconds
+[2026-12-23T19:34:57.919+0000] {processor.py:161} INFO - Started process (PID=367) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:34:57.923+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:34:57.929+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:57.929+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:34:58.175+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:34:58.205+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:58.205+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:34:58.226+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:58.225+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:34:58.235+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:58.235+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:34:58.240+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:34:58.240+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:34:58.262+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.350 seconds
+[2026-12-23T19:35:28.580+0000] {processor.py:161} INFO - Started process (PID=374) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:35:28.584+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:35:28.590+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:28.589+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:35:28.874+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:35:28.909+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:28.909+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:35:28.932+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:28.932+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:35:28.942+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:28.941+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:35:28.947+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:28.947+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:35:28.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.397 seconds
+[2026-12-23T19:35:59.259+0000] {processor.py:161} INFO - Started process (PID=381) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:35:59.263+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:35:59.269+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:59.268+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:35:59.468+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:35:59.503+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:59.503+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:35:59.530+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:59.529+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:35:59.538+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:59.538+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:35:59.544+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:35:59.544+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:35:59.574+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.323 seconds
+[2026-12-23T19:36:29.868+0000] {processor.py:161} INFO - Started process (PID=388) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:36:29.873+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:36:29.879+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:36:29.879+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:36:30.089+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:36:30.121+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:36:30.121+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:36:30.141+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:36:30.140+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:36:30.151+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:36:30.151+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:36:30.155+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:36:30.155+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:36:30.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.316 seconds
+[2026-12-23T19:37:00.459+0000] {processor.py:161} INFO - Started process (PID=395) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:37:00.462+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:37:00.467+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:00.467+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:37:00.722+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:37:00.753+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:00.753+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:37:00.775+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:00.775+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:37:00.784+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:00.784+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:37:00.790+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:00.790+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:37:00.809+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.356 seconds
+[2026-12-23T19:37:31.073+0000] {processor.py:161} INFO - Started process (PID=402) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:37:31.077+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:37:31.083+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:31.083+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:37:31.324+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:37:31.357+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:31.357+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:37:31.381+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:31.381+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:37:31.390+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:31.389+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:37:31.393+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:37:31.393+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:37:31.419+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.353 seconds
+[2026-12-23T19:38:01.756+0000] {processor.py:161} INFO - Started process (PID=409) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:38:01.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:38:01.766+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:01.766+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:38:01.991+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:38:02.028+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:02.027+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:38:02.053+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:02.053+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:38:02.063+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:02.062+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:38:02.067+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:02.066+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:38:02.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.344 seconds
+[2026-12-23T19:38:32.359+0000] {processor.py:161} INFO - Started process (PID=416) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:38:32.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:38:32.370+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:32.369+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:38:32.554+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:38:32.594+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:32.594+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:38:32.622+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:32.621+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:38:32.630+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:32.630+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:38:32.635+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:38:32.634+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:38:32.660+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.309 seconds
+[2026-12-23T19:39:02.967+0000] {processor.py:161} INFO - Started process (PID=423) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:39:02.972+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:39:02.977+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:02.976+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:39:03.222+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:39:03.259+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:03.259+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:39:03.286+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:03.285+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:39:03.294+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:03.294+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:39:03.299+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:03.298+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:39:03.325+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.364 seconds
+[2026-12-23T19:39:33.600+0000] {processor.py:161} INFO - Started process (PID=430) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:39:33.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:39:33.607+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:33.607+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:39:33.746+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:39:33.779+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:33.778+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:39:33.804+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:33.804+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:39:33.813+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:33.812+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:39:33.817+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:39:33.817+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:39:33.840+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.251 seconds
+[2026-12-23T19:40:04.126+0000] {processor.py:161} INFO - Started process (PID=437) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:40:04.133+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:40:04.143+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:04.142+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:40:04.371+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:40:04.405+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:04.405+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:40:04.429+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:04.429+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:40:04.436+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:04.436+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:40:04.441+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:04.441+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:40:04.463+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.358 seconds
+[2026-12-23T19:40:34.737+0000] {processor.py:161} INFO - Started process (PID=444) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:40:34.740+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:40:34.744+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:34.743+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:40:34.883+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:40:34.914+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:34.914+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:40:34.934+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:34.934+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:40:34.940+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:34.940+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:40:34.945+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:40:34.944+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:40:34.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.240 seconds
+[2026-12-23T19:41:05.269+0000] {processor.py:161} INFO - Started process (PID=451) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:41:05.273+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:41:05.279+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:05.278+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:41:05.477+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:41:05.521+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:05.520+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:41:05.549+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:05.548+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:41:05.559+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:05.559+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:41:05.564+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:05.564+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:41:05.589+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.327 seconds
+[2026-12-23T19:41:35.853+0000] {processor.py:161} INFO - Started process (PID=458) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:41:35.856+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:41:35.864+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:35.863+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:41:36.097+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:41:36.132+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:36.132+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:41:36.156+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:36.156+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:41:36.166+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:36.166+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:41:36.170+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:41:36.170+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:41:36.190+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.345 seconds
+[2026-12-23T19:42:06.471+0000] {processor.py:161} INFO - Started process (PID=465) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:42:06.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:42:06.478+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:06.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:42:06.681+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:42:06.710+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:06.710+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:42:06.732+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:06.732+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:42:06.739+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:06.738+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:42:06.743+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:06.743+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:42:06.768+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.304 seconds
+[2026-12-23T19:42:37.001+0000] {processor.py:161} INFO - Started process (PID=472) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:42:37.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:42:37.011+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:37.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:42:37.181+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:42:37.215+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:37.215+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:42:37.239+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:37.239+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:42:37.249+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:37.249+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:42:37.253+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:42:37.253+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:42:37.281+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.286 seconds
+[2026-12-23T19:43:07.949+0000] {processor.py:161} INFO - Started process (PID=479) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:43:07.954+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:43:07.960+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:07.960+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:43:08.156+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:43:08.190+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:08.190+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:43:08.213+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:08.213+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:43:08.222+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:08.222+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:43:08.227+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:08.227+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:43:08.254+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.317 seconds
+[2026-12-23T19:43:38.450+0000] {processor.py:161} INFO - Started process (PID=486) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:43:38.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:43:38.460+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:38.459+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:43:38.657+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:43:38.690+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:38.690+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:43:38.713+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:38.712+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:43:38.721+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:38.721+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:43:38.725+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:43:38.724+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:43:38.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.306 seconds
+[2026-12-23T19:44:09.045+0000] {processor.py:161} INFO - Started process (PID=493) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:44:09.048+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:44:09.052+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:09.052+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:44:09.271+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:44:09.301+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:09.300+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:44:09.325+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:09.325+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:44:09.333+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:09.332+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:44:09.338+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:09.338+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:44:09.362+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.325 seconds
+[2026-12-23T19:44:39.680+0000] {processor.py:161} INFO - Started process (PID=500) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:44:39.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:44:39.690+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:39.689+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:44:39.940+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:44:40.019+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:40.019+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:44:40.057+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:40.057+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:44:40.069+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:40.068+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:44:40.075+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:44:40.075+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:44:40.107+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.446 seconds
+[2026-12-23T19:45:10.421+0000] {processor.py:161} INFO - Started process (PID=507) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:45:10.425+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:45:10.432+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:10.432+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:45:10.702+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:45:10.749+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:10.748+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:45:10.776+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:10.776+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:45:10.784+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:10.784+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:45:10.788+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:10.787+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:45:10.806+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.390 seconds
+[2026-12-23T19:45:41.105+0000] {processor.py:161} INFO - Started process (PID=515) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:45:41.108+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:45:41.112+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:41.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:45:41.306+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:45:41.338+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:41.337+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:45:41.371+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:41.371+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:45:41.378+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:41.378+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:45:41.384+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:45:41.384+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:45:41.404+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.308 seconds
+[2026-12-23T19:46:11.706+0000] {processor.py:161} INFO - Started process (PID=522) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:46:11.710+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:46:11.715+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:11.714+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:46:11.894+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:46:11.923+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:11.923+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:46:11.944+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:11.943+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:46:11.952+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:11.952+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:46:11.956+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:11.955+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:46:11.985+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.287 seconds
+[2026-12-23T19:46:42.235+0000] {processor.py:161} INFO - Started process (PID=529) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:46:42.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:46:42.244+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:42.244+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:46:42.463+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:46:42.494+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:42.494+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:46:42.514+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:42.514+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:46:42.522+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:42.522+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:46:42.526+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:46:42.526+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:46:42.547+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.318 seconds
+[2026-12-23T19:47:12.807+0000] {processor.py:161} INFO - Started process (PID=536) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:47:12.811+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:47:12.817+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:12.817+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:47:13.112+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:47:13.142+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:13.141+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:47:13.166+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:13.166+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:47:13.174+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:13.174+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:47:13.180+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:13.180+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:47:13.202+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.400 seconds
+[2026-12-23T19:47:43.919+0000] {processor.py:161} INFO - Started process (PID=543) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:47:43.922+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:47:43.927+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:43.927+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:47:44.133+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:47:44.167+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:44.167+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:47:44.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:44.194+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:47:44.202+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:44.202+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:47:44.207+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:47:44.207+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:47:44.231+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.317 seconds
+[2026-12-23T19:48:14.490+0000] {processor.py:161} INFO - Started process (PID=550) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:48:14.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:48:14.498+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:14.498+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:48:14.666+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:48:14.694+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:14.694+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:48:14.713+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:14.713+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:48:14.719+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:14.719+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:48:14.726+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:14.726+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:48:14.745+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.262 seconds
+[2026-12-23T19:48:45.016+0000] {processor.py:161} INFO - Started process (PID=557) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:48:45.021+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:48:45.027+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:45.027+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:48:45.242+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:48:45.275+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:45.274+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:48:45.298+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:45.298+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:48:45.306+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:45.306+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:48:45.312+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:48:45.312+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:48:45.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.321 seconds
+[2026-12-23T19:49:15.640+0000] {processor.py:161} INFO - Started process (PID=564) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:49:15.644+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:49:15.651+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:15.650+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:49:15.844+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:49:15.875+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:15.875+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:49:15.895+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:15.895+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:49:15.904+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:15.903+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:49:15.909+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:15.909+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:49:15.931+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.302 seconds
+[2026-12-23T19:49:46.217+0000] {processor.py:161} INFO - Started process (PID=571) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:49:46.220+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:49:46.227+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:46.226+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:49:46.464+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:49:46.497+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:46.496+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:49:46.520+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:46.520+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:49:46.528+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:46.528+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:49:46.531+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:49:46.531+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:49:46.556+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.345 seconds
+[2026-12-23T19:50:16.819+0000] {processor.py:161} INFO - Started process (PID=578) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:50:16.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:50:16.831+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:16.831+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:50:17.019+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:50:17.046+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:17.046+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:50:17.066+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:17.065+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:50:17.074+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:17.074+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:50:17.080+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:17.080+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:50:17.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.294 seconds
+[2026-12-23T19:50:47.382+0000] {processor.py:161} INFO - Started process (PID=585) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:50:47.386+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:50:47.392+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:47.391+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:50:47.617+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:50:47.659+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:47.658+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:50:47.697+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:47.697+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:50:47.715+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:47.714+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:50:47.726+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:50:47.725+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:50:47.804+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.438 seconds
+[2026-12-23T19:51:18.125+0000] {processor.py:161} INFO - Started process (PID=592) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:51:18.129+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:51:18.134+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:18.133+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:51:18.361+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:51:18.411+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:18.411+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:51:18.432+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:18.432+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:51:18.440+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:18.440+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:51:18.444+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:18.444+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:51:18.466+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.349 seconds
+[2026-12-23T19:51:48.738+0000] {processor.py:161} INFO - Started process (PID=599) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:51:48.742+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:51:48.752+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:48.751+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:51:48.987+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:51:49.025+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:49.025+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:51:49.048+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:49.047+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:51:49.059+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:49.059+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:51:49.065+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:51:49.064+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:51:49.093+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.366 seconds
+[2026-12-23T19:52:19.363+0000] {processor.py:161} INFO - Started process (PID=606) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:52:19.366+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:52:19.373+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:19.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:52:19.568+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:52:19.607+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:19.606+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:52:19.635+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:19.635+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:52:19.642+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:19.642+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:52:19.647+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:19.646+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:52:19.669+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.313 seconds
+[2026-12-23T19:52:49.953+0000] {processor.py:161} INFO - Started process (PID=613) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:52:49.957+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:52:49.964+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:49.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:52:50.194+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:52:50.220+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:50.220+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:52:50.240+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:50.240+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:52:50.247+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:50.247+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:52:50.252+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:52:50.252+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:52:50.273+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.324 seconds
+[2026-12-23T19:53:20.554+0000] {processor.py:161} INFO - Started process (PID=620) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:53:20.559+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:53:20.565+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:20.565+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:53:20.779+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:53:20.810+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:20.810+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:53:20.829+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:20.829+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:53:20.840+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:20.840+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:53:20.844+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:20.844+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:53:20.869+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.322 seconds
+[2026-12-23T19:53:51.145+0000] {processor.py:161} INFO - Started process (PID=627) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:53:51.149+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:53:51.157+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:51.157+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:53:51.381+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:53:51.411+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:51.411+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:53:51.434+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:51.434+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:53:51.442+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:51.442+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:53:51.447+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:53:51.447+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:53:51.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.329 seconds
+[2026-12-23T19:54:21.775+0000] {processor.py:161} INFO - Started process (PID=640) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:54:21.779+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:54:21.784+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:21.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:54:21.997+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:54:22.025+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:22.025+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:54:22.046+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:22.046+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:54:22.055+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:22.055+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:54:22.058+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:22.058+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:54:22.079+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.309 seconds
+[2026-12-23T19:54:52.341+0000] {processor.py:161} INFO - Started process (PID=647) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:54:52.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:54:52.351+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:52.351+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:54:52.617+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:54:52.655+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:52.654+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:54:52.674+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:52.674+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:54:52.684+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:52.684+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:54:52.693+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:54:52.693+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:54:52.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.381 seconds
+[2026-12-23T19:55:22.997+0000] {processor.py:161} INFO - Started process (PID=654) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:55:23.001+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:55:23.005+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:23.005+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:55:23.242+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:55:23.285+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:23.284+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:55:23.314+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:23.314+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:55:23.322+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:23.321+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:55:23.326+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:23.326+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:55:23.347+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.356 seconds
+[2026-12-23T19:55:53.654+0000] {processor.py:161} INFO - Started process (PID=661) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:55:53.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:55:53.664+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:53.663+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:55:53.941+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:55:53.970+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:53.969+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:55:53.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:53.991+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:55:53.999+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:53.999+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:55:54.005+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:55:54.004+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:55:54.028+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.379 seconds
+[2026-12-23T19:56:24.329+0000] {processor.py:161} INFO - Started process (PID=668) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:56:24.333+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:56:24.344+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:24.342+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:56:24.589+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:56:24.651+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:24.651+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:56:24.689+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:24.689+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:56:24.706+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:24.705+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:56:24.711+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:24.711+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:56:24.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.430 seconds
+[2026-12-23T19:56:55.135+0000] {processor.py:161} INFO - Started process (PID=675) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:56:55.153+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:56:55.159+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:55.159+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:56:55.338+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:56:55.378+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:55.378+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:56:55.403+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:55.403+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:56:55.412+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:55.412+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:56:55.415+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:56:55.415+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:56:55.436+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.326 seconds
+[2026-12-23T19:57:25.698+0000] {processor.py:161} INFO - Started process (PID=682) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:57:25.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:57:25.708+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:25.708+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:57:25.945+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:57:25.979+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:25.978+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:57:26.014+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:26.013+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:57:26.027+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:26.027+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:57:26.033+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:26.032+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:57:26.061+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.372 seconds
+[2026-12-23T19:57:56.369+0000] {processor.py:161} INFO - Started process (PID=689) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:57:56.373+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:57:56.378+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:56.377+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:57:56.557+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:57:56.587+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:56.587+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:57:56.609+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:56.609+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:57:56.618+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:56.618+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:57:56.624+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:57:56.623+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:57:56.649+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.288 seconds
+[2026-12-23T19:58:26.905+0000] {processor.py:161} INFO - Started process (PID=696) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:58:26.909+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:58:26.916+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:26.916+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:58:27.105+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:58:27.154+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:27.153+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:58:27.184+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:27.184+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:58:27.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:27.194+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:58:27.199+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:27.198+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:58:27.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.332 seconds
+[2026-12-23T19:58:57.531+0000] {processor.py:161} INFO - Started process (PID=703) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:58:57.535+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:58:57.541+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:57.541+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:58:57.862+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'produce_json', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:58:57.904+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:57.904+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:58:57.925+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:57.925+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:58:57.934+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:57.934+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:58:57.937+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:58:57.937+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:58:57.959+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.435 seconds
+[2026-12-23T19:59:28.248+0000] {processor.py:161} INFO - Started process (PID=710) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:59:28.254+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:59:28.262+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:28.261+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:59:28.541+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:59:28.575+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:28.575+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:59:28.595+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:28.595+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:59:28.604+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:28.604+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:59:28.610+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:28.610+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:59:28.634+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.393 seconds
+[2026-12-23T19:59:58.914+0000] {processor.py:161} INFO - Started process (PID=717) to work on /opt/airflow/dags/main.py
+[2026-12-23T19:59:58.919+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T19:59:58.926+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:58.926+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T19:59:59.135+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T19:59:59.166+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:59.166+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T19:59:59.186+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:59.186+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T19:59:59.193+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:59.193+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T19:59:59.199+0000] {logging_mixin.py:188} INFO - [2026-12-23T19:59:59.198+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T19:59:59.221+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.324 seconds
+[2026-12-23T20:00:29.477+0000] {processor.py:161} INFO - Started process (PID=724) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:00:29.481+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:00:29.487+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:00:29.487+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:00:29.708+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:00:29.742+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:00:29.742+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:00:29.771+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:00:29.771+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:00:29.781+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:00:29.781+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:00:29.785+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:00:29.785+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:00:29.809+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.339 seconds
+[2026-12-23T20:01:00.115+0000] {processor.py:161} INFO - Started process (PID=731) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:01:00.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:01:00.124+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:00.124+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:01:00.305+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:01:00.338+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:00.338+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:01:00.363+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:00.362+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:01:00.371+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:00.371+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:01:00.377+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:00.377+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:01:00.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.293 seconds
+[2026-12-23T20:01:30.705+0000] {processor.py:161} INFO - Started process (PID=738) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:01:30.708+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:01:30.715+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:30.714+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:01:30.892+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:01:30.929+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:30.929+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:01:30.953+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:30.953+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:01:30.961+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:30.961+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:01:30.965+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:01:30.965+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:01:30.994+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.296 seconds
+[2026-12-23T20:02:01.286+0000] {processor.py:161} INFO - Started process (PID=745) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:02:01.290+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:02:01.297+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:01.297+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:02:01.565+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:02:01.595+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:01.595+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:02:01.612+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:01.612+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:02:01.621+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:01.621+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:02:01.624+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:01.624+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:02:01.646+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.367 seconds
+[2026-12-23T20:02:31.912+0000] {processor.py:161} INFO - Started process (PID=752) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:02:31.914+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:02:31.918+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:31.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:02:32.120+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:02:32.151+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:32.151+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:02:32.172+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:32.172+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:02:32.179+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:32.179+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:02:32.184+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:02:32.184+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:02:32.206+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.300 seconds
+[2026-12-23T20:03:02.613+0000] {processor.py:161} INFO - Started process (PID=759) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:03:02.619+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:03:02.627+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:02.626+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:03:02.816+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:03:02.849+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:02.849+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:03:02.874+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:02.874+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:03:02.885+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:02.885+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:03:02.889+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:02.889+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:03:02.922+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.317 seconds
+[2026-12-23T20:03:33.183+0000] {processor.py:161} INFO - Started process (PID=766) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:03:33.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:03:33.192+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:33.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:03:33.434+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'data_quality', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:03:33.467+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:33.467+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:03:33.490+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:33.490+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:03:33.496+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:33.496+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:03:33.501+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:03:33.501+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:03:33.524+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.348 seconds
+[2026-12-23T20:04:03.803+0000] {processor.py:161} INFO - Started process (PID=773) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:04:03.808+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:04:03.815+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:03.814+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:04:04.061+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:04:04.095+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:04.095+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:04:04.118+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:04.118+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:04:04.127+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:04.127+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:04:04.132+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:04.131+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:04:04.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.361 seconds
+[2026-12-23T20:04:34.419+0000] {processor.py:161} INFO - Started process (PID=780) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:04:34.422+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:04:34.428+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:34.428+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:04:34.664+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:04:34.708+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:34.708+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:04:34.736+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:34.736+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:04:34.745+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:34.745+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:04:34.749+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:04:34.748+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:04:34.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.366 seconds
+[2026-12-23T20:05:05.068+0000] {processor.py:161} INFO - Started process (PID=787) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:05:05.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:05:05.077+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:05.076+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:05:05.245+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:05:05.279+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:05.279+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:05:05.304+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:05.304+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:05:05.311+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:05.310+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:05:05.316+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:05.315+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:05:05.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.282 seconds
+[2026-12-23T20:05:35.605+0000] {processor.py:161} INFO - Started process (PID=794) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:05:35.608+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:05:35.613+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:35.613+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:05:35.856+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:05:35.888+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:35.888+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:05:35.913+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:35.912+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:05:35.921+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:35.920+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:05:35.927+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:05:35.926+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:05:35.954+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.355 seconds
+[2026-12-23T20:06:06.222+0000] {processor.py:161} INFO - Started process (PID=801) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:06:06.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:06:06.231+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:06.231+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:06:06.443+0000] {processor.py:840} INFO - DAG(s) 'update_db', 'produce_json', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:06:06.502+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:06.502+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:06:06.531+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:06.530+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:06:06.539+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:06.539+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:06:06.545+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:06.544+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:06:06.567+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.351 seconds
+[2026-12-23T20:06:36.867+0000] {processor.py:161} INFO - Started process (PID=808) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:06:36.871+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:06:36.878+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:36.878+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:06:37.142+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'update_db', 'data_quality' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:06:37.173+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:37.173+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:06:37.197+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:37.197+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:06:37.205+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:37.205+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:06:37.209+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:06:37.209+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:06:37.233+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.373 seconds
+[2026-12-23T20:07:07.530+0000] {processor.py:161} INFO - Started process (PID=815) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:07:07.534+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:07:07.540+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:07.539+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:07:07.759+0000] {processor.py:840} INFO - DAG(s) 'data_quality', 'update_db', 'produce_json' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:07:07.789+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:07.788+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:07:07.809+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:07.809+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:07:07.818+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:07.818+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:07:07.822+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:07.822+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:07:07.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.324 seconds
+[2026-12-23T20:07:38.207+0000] {processor.py:161} INFO - Started process (PID=822) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:07:38.214+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:07:38.224+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:38.223+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
+[2026-12-23T20:07:38.528+0000] {processor.py:840} INFO - DAG(s) 'produce_json', 'data_quality', 'update_db' retrieved from /opt/airflow/dags/main.py
+[2026-12-23T20:07:38.600+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:38.600+0000] {dag.py:3096} INFO - Sync 3 DAGs
+[2026-12-23T20:07:38.655+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:38.654+0000] {dag.py:3954} INFO - Setting next_dagrun for data_quality to None, run_after=None
+[2026-12-23T20:07:38.668+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:38.668+0000] {dag.py:3954} INFO - Setting next_dagrun for produce_json to 2026-12-23 13:00:00+00:00, run_after=2026-12-24 13:00:00+00:00
+[2026-12-23T20:07:38.674+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:07:38.674+0000] {dag.py:3954} INFO - Setting next_dagrun for update_db to None, run_after=None
+[2026-12-23T20:07:38.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/main.py took 0.548 seconds
+[2026-12-23T20:08:08.812+0000] {processor.py:161} INFO - Started process (PID=830) to work on /opt/airflow/dags/main.py
+[2026-12-23T20:08:08.818+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/main.py for tasks to queue
+[2026-12-23T20:08:08.827+0000] {logging_mixin.py:188} INFO - [2026-12-23T20:08:08.827+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/main.py
